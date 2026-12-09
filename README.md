@@ -108,10 +108,11 @@ plugin change. Outages degrade silently to a plain request.
 
 ## Quick start
 
-1. Install the plugin (Dify → Plugins → GitHub: this repo, or Marketplace, or
-   the `.difypkg` release asset).
+1. Install the plugin from the [Dify Marketplace][marketplace], from **Plugins →
+   GitHub** with this repo, or from the `.difypkg` release asset.
 2. Add a model from the **Agent Hints** provider: set the OpenAI-compatible
-   `endpoint_url` (e.g. a Dynamo frontend) and optionally an `api_key`.
+   `endpoint_url` (e.g. a Dynamo frontend) and optionally an `api_key`. Dify's
+   model-provider walkthrough: [Cloud][dify-docs-cloud] · [self-hosted][dify-docs-self].
 3. Bind the model in any workflow LLM node and tune priority and generation
    parameters in the node's parameter panel.
 
@@ -124,6 +125,10 @@ values are omitted. The plugin does not insert UI defaults for absent parameters
 | `temperature` | 0–2 | 1.0 |
 | `max_tokens` | 1–configured context size | 512, capped by context size |
 | `top_p` | 0–1 | 1.0 |
+
+[marketplace]: https://marketplace.dify.ai/plugin/tree-zby/agent-hints?utm_source=github&utm_medium=referral&utm_campaign=model_provider_docs_partner_2026q4&utm_content=tree_zby_agent_hints_intro_v1_marketplace
+[dify-docs-cloud]: https://docs.dify.ai/en/cloud/use-dify/workspace/model-providers?utm_source=github&utm_medium=referral&utm_campaign=model_provider_docs_partner_2026q4&utm_content=tree_zby_agent_hints_intro_v1_dify
+[dify-docs-self]: https://docs.dify.ai/en/self-host/use-dify/workspace/model-providers?utm_source=github&utm_medium=referral&utm_campaign=model_provider_docs_partner_2026q4&utm_content=tree_zby_agent_hints_intro_v1_dify
 
 ## Dify integration (companion, optional)
 
